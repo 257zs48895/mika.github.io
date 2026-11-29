@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>My Tasks.</h1>
+  <p>今日やることを整理しよう。</p>
+
+  <input type="text" id="taskInput" placeholder="タスクを入力してください">
+  <button id="addButton">追加</button>
+
+  <h2>Today's Tasks</h2>
+  <ul id="taskList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
