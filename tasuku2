@@ -1,0 +1,65 @@
+
+/* ページ全体のデザイン */
+body {
+  background-color: #f4f3ef;
+  font-family: Arial, sans-serif;
+  color: #333333;
+  text-align: center;
+  padding: 50px 20px;
+  margin: 0;
+}
+
+/* メインタイトル */
+h1 {
+  font-size: 40px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+/* 説明文 */
+p {
+  color: #888888;
+  margin-bottom: 30px;
+}
+
+/* 入力欄 */
+input {
+  padding: 12px;
+  width: 230px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* ボタン */
+button {
+  padding: 12px 20px;
+  background-color: #333333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ボタンにカーソルを合わせたとき */
+button:hover {
+  background-color: #666666;
+}
+
+/* タスクリスト */
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+/* リストの各項目 */
+li {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  text-align: left;
+}
